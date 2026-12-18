@@ -1,6 +1,10 @@
 # Next Prayer (Android)
 
-A one-screen Jetpack Compose app that shows the next prayer and a live countdown to it, built on [`org.muslimtify.libmuslim:prayertimes`](https://central.sonatype.com/artifact/org.muslimtify.libmuslim/prayertimes). It is the companion project for the article "Prayer times on Android, offline, with Kotlin and Compose".
+This repository is an example project. It is the finished code for the tutorial **[Prayer times on Android, offline, with Kotlin and Compose](https://www.muslimtify.org/blog/prayer-times-on-android-offline-with-libmuslim)**, which builds it step by step with the [`org.muslimtify.libmuslim:prayertimes`](https://central.sonatype.com/artifact/org.muslimtify.libmuslim/prayertimes) library. Read the tutorial first if you want to know why the code is written the way it is.
+
+The same tutorial is on [Medium](https://medium.com/@rizkirakasiwi09/prayer-times-on-android-offline-with-kotlin-and-compose-f2b9823f0504) and [dev.to](https://dev.to/rizukirr/prayer-times-on-android-offline-with-kotlin-and-compose-3ige).
+
+The app is one Jetpack Compose screen that shows the next prayer and a live countdown to it.
 
 <img src="docs/screenshot.png" alt="Next Prayer, Makkah, KEMENAG method" width="320">
 
